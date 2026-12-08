@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upkeep — Home Maintenance Log</title>
+  <style>
+    :root {
+      --accent: #1B5E3A;
+      --bg: #F5F7F6;
+      --card: #FFFFFF;
+      --text: #111827;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1412;
+        --card: #1A221E;
+        --text: #F3F4F6;
+        --muted: #9CA3AF;
+        --border: #2A3530;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(27, 94, 58, 0.14);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 32px; letter-spacing: -0.02em; }
+    p { color: var(--muted); margin: 0 0 20px; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <span class="badge">iOS App · Local-First &amp; Private</span>
+      <h1>Upkeep: Home Maintenance Log</h1>
+      <p>
+        Track HVAC filters, water filters, appliance warranties, and home upkeep schedules privately on your iPhone — with no account required.
+      </p>
+      <p>
+        Need help, have a feature suggestion, or want to report an issue? Reach out anytime at
+        <a href="mailto:support@upkeep.app" style="color: var(--accent); font-weight: 600;">support@upkeep.app</a>.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="./privacy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="./terms.html">Terms of Use</a>
+      </div>
+    </div>
+    <footer>&copy; 2026 Upkeep. All rights reserved.</footer>
+  </div>
+</body>
+</html>
